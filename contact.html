@@ -1,0 +1,111 @@
+<!-- Сайт розроблено студентом Дубинчук Богдан Андрійович, група ФЕМП 3-13 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти - Aroma Café</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Aroma Café</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="menu.html">Меню</a></li>
+                <li><a href="order.html">Замовити</a></li>
+                <li><a href="about.html">Про нас</a></li>
+                <li><a href="contact.html" class="active">Контакти</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Контакти</h1>
+                <p>Зв'яжіться з нами</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Наші контакти</h2>
+                        <div class="contact-item">
+                            <h3>Адреса</h3>
+                            <p>Київ, вул. Хрещатик, 1<br>01001, Україна</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Телефон</h3>
+                            <p>+380 44 123 4567</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Email</h3>
+                            <p>info@aromacafe.ua</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Години роботи</h3>
+                            <p>Пн-Пт: 7:00 - 22:00<br>Сб-Нд: 8:00 - 23:00</p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <h2>Напишіть нам</h2>
+                        <div class="form-group">
+                            <label for="name">Ім'я</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Повідомлення</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Відправити</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aroma Café</h3>
+                    <p>Ваше улюблене місце для кави</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навігація</h4>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="menu.html">Меню</a></li>
+                        <li><a href="order.html">Замовити</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакти</h4>
+                    <p>Київ, вул. Хрещатик, 1</p>
+                    <p>+380 44 123 4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aroma Café. Розроблено Дубинчук Богдан Андрійович, група ФЕМП 3-13</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
